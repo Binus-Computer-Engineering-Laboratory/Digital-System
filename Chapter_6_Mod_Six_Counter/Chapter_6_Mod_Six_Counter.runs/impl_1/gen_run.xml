@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="impl_1" LaunchPart="xc7a100tcsg324-1" LaunchTime="1757577373">
+  <File Type="ROUTE-PWR" Name="Mod_Six_Counter_power_routed.rpt"/>
+  <File Type="PA-TCL" Name="Mod_Six_Counter.tcl"/>
+  <File Type="ROUTE-PWR-SUM" Name="Mod_Six_Counter_power_summary_routed.pb"/>
+  <File Type="REPORTS-TCL" Name="Mod_Six_Counter_reports.tcl"/>
+  <File Type="OPT-RQA-PB" Name="Mod_Six_Counter_rqa_opted.pb"/>
+  <File Type="BITSTR-MMI" Name="Mod_Six_Counter.mmi"/>
+  <File Type="OPT-METHODOLOGY-DRC" Name="Mod_Six_Counter_methodology_drc_opted.rpt"/>
+  <File Type="INIT-TIMING" Name="Mod_Six_Counter_timing_summary_init.rpt"/>
+  <File Type="OPT-TIMING" Name="Mod_Six_Counter_timing_summary_opted.rpt"/>
+  <File Type="OPT-DCP" Name="Mod_Six_Counter_opt.dcp"/>
+  <File Type="OPT-DRC" Name="Mod_Six_Counter_drc_opted.rpt"/>
+  <File Type="OPT-HWDEF" Name="Mod_Six_Counter.hwdef"/>
+  <File Type="PWROPT-DCP" Name="Mod_Six_Counter_pwropt.dcp"/>
+  <File Type="PWROPT-DRC" Name="Mod_Six_Counter_drc_pwropted.rpt"/>
+  <File Type="PWROPT-TIMING" Name="Mod_Six_Counter_timing_summary_pwropted.rpt"/>
+  <File Type="PLACE-DCP" Name="Mod_Six_Counter_placed.dcp"/>
+  <File Type="PLACE-IO" Name="Mod_Six_Counter_io_placed.rpt"/>
+  <File Type="PLACE-CLK" Name="Mod_Six_Counter_clock_utilization_placed.rpt"/>
+  <File Type="PLACE-UTIL" Name="Mod_Six_Counter_utilization_placed.rpt"/>
+  <File Type="PLACE-UTIL-PB" Name="Mod_Six_Counter_utilization_placed.pb"/>
+  <File Type="PLACE-CTRL" Name="Mod_Six_Counter_control_sets_placed.rpt"/>
+  <File Type="PLACE-SIMILARITY" Name="Mod_Six_Counter_incremental_reuse_placed.rpt"/>
+  <File Type="PLACE-PRE-SIMILARITY" Name="Mod_Six_Counter_incremental_reuse_pre_placed.rpt"/>
+  <File Type="BG-BIN" Name="Mod_Six_Counter.bin"/>
+  <File Type="PLACE-TIMING" Name="Mod_Six_Counter_timing_summary_placed.rpt"/>
+  <File Type="ROUTE-PWR-RPX" Name="Mod_Six_Counter_power_routed.rpx"/>
+  <File Type="PLACE-RQA-PB" Name="Mod_Six_Counter_rqa_placed.pb"/>
+  <File Type="POSTPLACE-PWROPT-DCP" Name="Mod_Six_Counter_postplace_pwropt.dcp"/>
+  <File Type="BITSTR-MSK" Name="Mod_Six_Counter.msk"/>
+  <File Type="POSTPLACE-PWROPT-TIMING" Name="Mod_Six_Counter_timing_summary_postplace_pwropted.rpt"/>
+  <File Type="PHYSOPT-DCP" Name="Mod_Six_Counter_physopt.dcp"/>
+  <File Type="PHYSOPT-DRC" Name="Mod_Six_Counter_drc_physopted.rpt"/>
+  <File Type="BITSTR-RBT" Name="Mod_Six_Counter.rbt"/>
+  <File Type="PHYSOPT-TIMING" Name="Mod_Six_Counter_timing_summary_physopted.rpt"/>
+  <File Type="ROUTE-ERROR-DCP" Name="Mod_Six_Counter_routed_error.dcp"/>
+  <File Type="ROUTE-DCP" Name="Mod_Six_Counter_routed.dcp"/>
+  <File Type="ROUTE-BLACKBOX-DCP" Name="Mod_Six_Counter_routed_bb.dcp"/>
+  <File Type="ROUTE-DRC" Name="Mod_Six_Counter_drc_routed.rpt"/>
+  <File Type="ROUTE-DRC-PB" Name="Mod_Six_Counter_drc_routed.pb"/>
+  <File Type="ROUTE-DRC-RPX" Name="Mod_Six_Counter_drc_routed.rpx"/>
+  <File Type="ROUTE-METHODOLOGY-DRC" Name="Mod_Six_Counter_methodology_drc_routed.rpt"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-RPX" Name="Mod_Six_Counter_methodology_drc_routed.rpx"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-PB" Name="Mod_Six_Counter_methodology_drc_routed.pb"/>
+  <File Type="ROUTE-RQS-PB" Name="Mod_Six_Counter_rqs_routed.pb"/>
+  <File Type="ROUTE-STATUS" Name="Mod_Six_Counter_route_status.rpt"/>
+  <File Type="ROUTE-STATUS-PB" Name="Mod_Six_Counter_route_status.pb"/>
+  <File Type="ROUTE-TIMINGSUMMARY" Name="Mod_Six_Counter_timing_summary_routed.rpt"/>
+  <File Type="ROUTE-TIMING-PB" Name="Mod_Six_Counter_timing_summary_routed.pb"/>
+  <File Type="ROUTE-TIMING-RPX" Name="Mod_Six_Counter_timing_summary_routed.rpx"/>
+  <File Type="ROUTE-SIMILARITY" Name="Mod_Six_Counter_incremental_reuse_routed.rpt"/>
+  <File Type="ROUTE-CLK" Name="Mod_Six_Counter_clock_utilization_routed.rpt"/>
+  <File Type="ROUTE-BUS-SKEW" Name="Mod_Six_Counter_bus_skew_routed.rpt"/>
+  <File Type="ROUTE-BUS-SKEW-PB" Name="Mod_Six_Counter_bus_skew_routed.pb"/>
+  <File Type="ROUTE-BUS-SKEW-RPX" Name="Mod_Six_Counter_bus_skew_routed.rpx"/>
+  <File Type="POSTROUTE-PHYSOPT-DCP" Name="Mod_Six_Counter_postroute_physopt.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-BLACKBOX-DCP" Name="Mod_Six_Counter_postroute_physopt_bb.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING" Name="Mod_Six_Counter_timing_summary_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-PB" Name="Mod_Six_Counter_timing_summary_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-RPX" Name="Mod_Six_Counter_timing_summary_postroute_physopted.rpx"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW" Name="Mod_Six_Counter_bus_skew_postroute_physopted.rpt"/>
+  <File Type="BG-BIT" Name="Mod_Six_Counter.bit"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-PB" Name="Mod_Six_Counter_bus_skew_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-RPX" Name="Mod_Six_Counter_bus_skew_postroute_physopted.rpx"/>
+  <File Type="BITSTR-NKY" Name="Mod_Six_Counter.nky"/>
+  <File Type="BITSTR-BMM" Name="Mod_Six_Counter_bd.bmm"/>
+  <File Type="PDI-FILE" Name="Mod_Six_Counter.pdi"/>
+  <File Type="BOOT-PDI-FILE" Name="Mod_Six_Counter_soc.pdi"/>
+  <File Type="PL-PDI-FILE" Name="Mod_Six_Counter_pld.pdi"/>
+  <File Type="RCFI_FILE" Name="Mod_Six_Counter.rcfi"/>
+  <File Type="CFI_FILE" Name="Mod_Six_Counter.cfi"/>
+  <File Type="RNPI_FILE" Name="Mod_Six_Counter.rnpi"/>
+  <File Type="NPI_FILE" Name="Mod_Six_Counter.npi"/>
+  <File Type="RBD_FILE" Name="Mod_Six_Counter.rbd"/>
+  <File Type="BITSTR-LTX" Name="debug_nets.ltx"/>
+  <File Type="BITSTR-LTX" Name="Mod_Six_Counter.ltx"/>
+  <File Type="BITSTR-SYSDEF" Name="Mod_Six_Counter.sysdef"/>
+  <File Type="BG-BGN" Name="Mod_Six_Counter.bgn"/>
+  <File Type="BG-DRC" Name="Mod_Six_Counter.drc"/>
+  <File Type="RDI-RDI" Name="Mod_Six_Counter.vdi"/>
+  <File Type="WBT-USG" Name="usage_statistics_webtalk.html"/>
+  <File Type="ROUTE-RQS" Name="Mod_Six_Counter_routed.rqs"/>
+  <File Type="POSTROUTE-PHYSOPT-RQS" Name="Mod_Six_Counter_postroute_physopted.rqs"/>
+  <File Type="ROUTE-RQS-RPT" Name="route_report_qor_suggestions_0.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-RQS-RPT" Name="postroute_physopt_report_qor_suggestions_0.rpt"/>
+  <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
+    <Filter Type="Srcs"/>
+    <File Path="$PSRCDIR/sources_1/new/Mod_Six_Counter.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="DesignMode" Val="RTL"/>
+      <Option Name="TopModule" Val="Mod_Six_Counter"/>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1" RelGenDir="$PGENDIR/constrs_1">
+    <Filter Type="Constrs"/>
+    <File Path="$PSRCDIR/constrs_1/new/pinDefinition.xdc">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="TargetConstrsFile" Val="$PSRCDIR/constrs_1/new/pinDefinition.xdc"/>
+      <Option Name="ConstrsType" Val="XDC"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="utils" Type="Utils" RelSrcDir="$PSRCDIR/utils_1" RelGenDir="$PGENDIR/utils_1">
+    <Filter Type="Utils"/>
+    <File Path="$PSRCDIR/utils_1/imports/synth_1/Mod_Six_Counter.dcp">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedInSteps" Val="synth_1"/>
+        <Attr Name="AutoDcp" Val="1"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2023">
+      <Desc>Default settings for Implementation.</Desc>
+    </StratHandle>
+    <Step Id="init_design"/>
+    <Step Id="opt_design"/>
+    <Step Id="power_opt_design"/>
+    <Step Id="place_design"/>
+    <Step Id="post_place_power_opt_design"/>
+    <Step Id="phys_opt_design"/>
+    <Step Id="route_design"/>
+    <Step Id="post_route_phys_opt_design"/>
+    <Step Id="write_bitstream"/>
+  </Strategy>
+</GenRun>

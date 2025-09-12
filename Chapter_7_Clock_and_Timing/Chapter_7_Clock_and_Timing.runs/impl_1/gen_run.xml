@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="impl_1" LaunchPart="xc7a100tcsg324-1" LaunchTime="1757578340">
+  <File Type="ROUTE-PWR" Name="Clock_and_Timing_power_routed.rpt"/>
+  <File Type="PA-TCL" Name="Clock_and_Timing.tcl"/>
+  <File Type="ROUTE-PWR-SUM" Name="Clock_and_Timing_power_summary_routed.pb"/>
+  <File Type="REPORTS-TCL" Name="Clock_and_Timing_reports.tcl"/>
+  <File Type="OPT-RQA-PB" Name="Clock_and_Timing_rqa_opted.pb"/>
+  <File Type="BITSTR-MMI" Name="Clock_and_Timing.mmi"/>
+  <File Type="OPT-METHODOLOGY-DRC" Name="Clock_and_Timing_methodology_drc_opted.rpt"/>
+  <File Type="INIT-TIMING" Name="Clock_and_Timing_timing_summary_init.rpt"/>
+  <File Type="OPT-TIMING" Name="Clock_and_Timing_timing_summary_opted.rpt"/>
+  <File Type="OPT-DCP" Name="Clock_and_Timing_opt.dcp"/>
+  <File Type="OPT-DRC" Name="Clock_and_Timing_drc_opted.rpt"/>
+  <File Type="OPT-HWDEF" Name="Clock_and_Timing.hwdef"/>
+  <File Type="PWROPT-DCP" Name="Clock_and_Timing_pwropt.dcp"/>
+  <File Type="PWROPT-DRC" Name="Clock_and_Timing_drc_pwropted.rpt"/>
+  <File Type="PWROPT-TIMING" Name="Clock_and_Timing_timing_summary_pwropted.rpt"/>
+  <File Type="PLACE-DCP" Name="Clock_and_Timing_placed.dcp"/>
+  <File Type="PLACE-IO" Name="Clock_and_Timing_io_placed.rpt"/>
+  <File Type="PLACE-CLK" Name="Clock_and_Timing_clock_utilization_placed.rpt"/>
+  <File Type="PLACE-UTIL" Name="Clock_and_Timing_utilization_placed.rpt"/>
+  <File Type="PLACE-UTIL-PB" Name="Clock_and_Timing_utilization_placed.pb"/>
+  <File Type="PLACE-CTRL" Name="Clock_and_Timing_control_sets_placed.rpt"/>
+  <File Type="PLACE-SIMILARITY" Name="Clock_and_Timing_incremental_reuse_placed.rpt"/>
+  <File Type="PLACE-PRE-SIMILARITY" Name="Clock_and_Timing_incremental_reuse_pre_placed.rpt"/>
+  <File Type="BG-BIN" Name="Clock_and_Timing.bin"/>
+  <File Type="PLACE-TIMING" Name="Clock_and_Timing_timing_summary_placed.rpt"/>
+  <File Type="ROUTE-PWR-RPX" Name="Clock_and_Timing_power_routed.rpx"/>
+  <File Type="PLACE-RQA-PB" Name="Clock_and_Timing_rqa_placed.pb"/>
+  <File Type="POSTPLACE-PWROPT-DCP" Name="Clock_and_Timing_postplace_pwropt.dcp"/>
+  <File Type="BITSTR-MSK" Name="Clock_and_Timing.msk"/>
+  <File Type="POSTPLACE-PWROPT-TIMING" Name="Clock_and_Timing_timing_summary_postplace_pwropted.rpt"/>
+  <File Type="PHYSOPT-DCP" Name="Clock_and_Timing_physopt.dcp"/>
+  <File Type="PHYSOPT-DRC" Name="Clock_and_Timing_drc_physopted.rpt"/>
+  <File Type="BITSTR-RBT" Name="Clock_and_Timing.rbt"/>
+  <File Type="PHYSOPT-TIMING" Name="Clock_and_Timing_timing_summary_physopted.rpt"/>
+  <File Type="ROUTE-ERROR-DCP" Name="Clock_and_Timing_routed_error.dcp"/>
+  <File Type="ROUTE-DCP" Name="Clock_and_Timing_routed.dcp"/>
+  <File Type="ROUTE-BLACKBOX-DCP" Name="Clock_and_Timing_routed_bb.dcp"/>
+  <File Type="ROUTE-DRC" Name="Clock_and_Timing_drc_routed.rpt"/>
+  <File Type="ROUTE-DRC-PB" Name="Clock_and_Timing_drc_routed.pb"/>
+  <File Type="ROUTE-DRC-RPX" Name="Clock_and_Timing_drc_routed.rpx"/>
+  <File Type="ROUTE-METHODOLOGY-DRC" Name="Clock_and_Timing_methodology_drc_routed.rpt"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-RPX" Name="Clock_and_Timing_methodology_drc_routed.rpx"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-PB" Name="Clock_and_Timing_methodology_drc_routed.pb"/>
+  <File Type="ROUTE-RQS-PB" Name="Clock_and_Timing_rqs_routed.pb"/>
+  <File Type="ROUTE-STATUS" Name="Clock_and_Timing_route_status.rpt"/>
+  <File Type="ROUTE-STATUS-PB" Name="Clock_and_Timing_route_status.pb"/>
+  <File Type="ROUTE-TIMINGSUMMARY" Name="Clock_and_Timing_timing_summary_routed.rpt"/>
+  <File Type="ROUTE-TIMING-PB" Name="Clock_and_Timing_timing_summary_routed.pb"/>
+  <File Type="ROUTE-TIMING-RPX" Name="Clock_and_Timing_timing_summary_routed.rpx"/>
+  <File Type="ROUTE-SIMILARITY" Name="Clock_and_Timing_incremental_reuse_routed.rpt"/>
+  <File Type="ROUTE-CLK" Name="Clock_and_Timing_clock_utilization_routed.rpt"/>
+  <File Type="ROUTE-BUS-SKEW" Name="Clock_and_Timing_bus_skew_routed.rpt"/>
+  <File Type="ROUTE-BUS-SKEW-PB" Name="Clock_and_Timing_bus_skew_routed.pb"/>
+  <File Type="ROUTE-BUS-SKEW-RPX" Name="Clock_and_Timing_bus_skew_routed.rpx"/>
+  <File Type="POSTROUTE-PHYSOPT-DCP" Name="Clock_and_Timing_postroute_physopt.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-BLACKBOX-DCP" Name="Clock_and_Timing_postroute_physopt_bb.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING" Name="Clock_and_Timing_timing_summary_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-PB" Name="Clock_and_Timing_timing_summary_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-RPX" Name="Clock_and_Timing_timing_summary_postroute_physopted.rpx"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW" Name="Clock_and_Timing_bus_skew_postroute_physopted.rpt"/>
+  <File Type="BG-BIT" Name="Clock_and_Timing.bit"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-PB" Name="Clock_and_Timing_bus_skew_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-RPX" Name="Clock_and_Timing_bus_skew_postroute_physopted.rpx"/>
+  <File Type="BITSTR-NKY" Name="Clock_and_Timing.nky"/>
+  <File Type="BITSTR-BMM" Name="Clock_and_Timing_bd.bmm"/>
+  <File Type="PDI-FILE" Name="Clock_and_Timing.pdi"/>
+  <File Type="BOOT-PDI-FILE" Name="Clock_and_Timing_soc.pdi"/>
+  <File Type="PL-PDI-FILE" Name="Clock_and_Timing_pld.pdi"/>
+  <File Type="RCFI_FILE" Name="Clock_and_Timing.rcfi"/>
+  <File Type="CFI_FILE" Name="Clock_and_Timing.cfi"/>
+  <File Type="RNPI_FILE" Name="Clock_and_Timing.rnpi"/>
+  <File Type="NPI_FILE" Name="Clock_and_Timing.npi"/>
+  <File Type="RBD_FILE" Name="Clock_and_Timing.rbd"/>
+  <File Type="BITSTR-LTX" Name="debug_nets.ltx"/>
+  <File Type="BITSTR-LTX" Name="Clock_and_Timing.ltx"/>
+  <File Type="BITSTR-SYSDEF" Name="Clock_and_Timing.sysdef"/>
+  <File Type="BG-BGN" Name="Clock_and_Timing.bgn"/>
+  <File Type="BG-DRC" Name="Clock_and_Timing.drc"/>
+  <File Type="RDI-RDI" Name="Clock_and_Timing.vdi"/>
+  <File Type="WBT-USG" Name="usage_statistics_webtalk.html"/>
+  <File Type="ROUTE-RQS" Name="Clock_and_Timing_routed.rqs"/>
+  <File Type="POSTROUTE-PHYSOPT-RQS" Name="Clock_and_Timing_postroute_physopted.rqs"/>
+  <File Type="ROUTE-RQS-RPT" Name="route_report_qor_suggestions_0.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-RQS-RPT" Name="postroute_physopt_report_qor_suggestions_0.rpt"/>
+  <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
+    <Filter Type="Srcs"/>
+    <File Path="$PSRCDIR/sources_1/new/Clock_and_Timing.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="DesignMode" Val="RTL"/>
+      <Option Name="TopModule" Val="Clock_and_Timing"/>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1" RelGenDir="$PGENDIR/constrs_1">
+    <Filter Type="Constrs"/>
+    <File Path="$PSRCDIR/constrs_1/new/pinDefinition.xdc">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="TargetConstrsFile" Val="$PSRCDIR/constrs_1/new/pinDefinition.xdc"/>
+      <Option Name="ConstrsType" Val="XDC"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="utils" Type="Utils" RelSrcDir="$PSRCDIR/utils_1" RelGenDir="$PGENDIR/utils_1">
+    <Filter Type="Utils"/>
+    <Config>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2023">
+      <Desc>Default settings for Implementation.</Desc>
+    </StratHandle>
+    <Step Id="init_design"/>
+    <Step Id="opt_design"/>
+    <Step Id="power_opt_design"/>
+    <Step Id="place_design"/>
+    <Step Id="post_place_power_opt_design"/>
+    <Step Id="phys_opt_design"/>
+    <Step Id="route_design"/>
+    <Step Id="post_route_phys_opt_design"/>
+    <Step Id="write_bitstream"/>
+  </Strategy>
+</GenRun>

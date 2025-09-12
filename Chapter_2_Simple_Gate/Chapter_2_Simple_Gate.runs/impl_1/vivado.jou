@@ -1,0 +1,14 @@
+#-----------------------------------------------------------
+# Vivado v2023.1 (64-bit)
+# SW Build 3865809 on Sun May  7 15:05:29 MDT 2023
+# IP Build 3864474 on Sun May  7 20:36:21 MDT 2023
+# SharedData Build 3865790 on Sun May 07 13:33:03 MDT 2023
+# Start of session at: Thu Sep 11 09:52:12 2025
+# Process ID: 21116
+# Current directory: D:/Praktikum_Digital_System/Chapter_2_Simple_Gate/Chapter_2_Simple_Gate.runs/impl_1
+# Command line: vivado.exe -log Simple_Gate.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source Simple_Gate.tcl -notrace
+# Log file: D:/Praktikum_Digital_System/Chapter_2_Simple_Gate/Chapter_2_Simple_Gate.runs/impl_1/Simple_Gate.vdi
+# Journal file: D:/Praktikum_Digital_System/Chapter_2_Simple_Gate/Chapter_2_Simple_Gate.runs/impl_1\vivado.jou
+# Running On: DESKTOP-50VUQO3, OS: Windows, CPU Frequency: 3394 MHz, CPU Physical cores: 16, Host memory: 17078 MB
+#-----------------------------------------------------------
+source Simple_Gate.tcl -notrace

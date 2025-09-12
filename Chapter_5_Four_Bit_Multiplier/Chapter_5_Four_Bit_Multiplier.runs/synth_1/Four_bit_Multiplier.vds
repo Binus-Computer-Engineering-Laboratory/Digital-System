@@ -1,0 +1,236 @@
+#-----------------------------------------------------------
+# Vivado v2023.1 (64-bit)
+# SW Build 3865809 on Sun May  7 15:05:29 MDT 2023
+# IP Build 3864474 on Sun May  7 20:36:21 MDT 2023
+# SharedData Build 3865790 on Sun May 07 13:33:03 MDT 2023
+# Start of session at: Thu Sep 11 14:08:02 2025
+# Process ID: 21916
+# Current directory: D:/Praktikum_Digital_System/Chapter_5_Four_Bit_Multiplier/Chapter_5_Four_Bit_Multiplier.runs/synth_1
+# Command line: vivado.exe -log Four_bit_Multiplier.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source Four_bit_Multiplier.tcl
+# Log file: D:/Praktikum_Digital_System/Chapter_5_Four_Bit_Multiplier/Chapter_5_Four_Bit_Multiplier.runs/synth_1/Four_bit_Multiplier.vds
+# Journal file: D:/Praktikum_Digital_System/Chapter_5_Four_Bit_Multiplier/Chapter_5_Four_Bit_Multiplier.runs/synth_1\vivado.jou
+# Running On: DESKTOP-50VUQO3, OS: Windows, CPU Frequency: 3394 MHz, CPU Physical cores: 16, Host memory: 17078 MB
+#-----------------------------------------------------------
+source Four_bit_Multiplier.tcl -notrace
+create_project: Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 474.539 ; gain = 201.480
+Command: read_checkpoint -auto_incremental -incremental D:/Praktikum_Digital_System/Chapter_5_Four_Bit_Multiplier/Chapter_5_Four_Bit_Multiplier.srcs/utils_1/imports/synth_1/Four_bit_Multiplier.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from D:/Praktikum_Digital_System/Chapter_5_Four_Bit_Multiplier/Chapter_5_Four_Bit_Multiplier.srcs/utils_1/imports/synth_1/Four_bit_Multiplier.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top Four_bit_Multiplier -part xc7a100tcsg324-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Device 21-403] Loading part xc7a100tcsg324-1
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 22948
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 1305.375 ; gain = 412.914
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'Four_bit_Multiplier' [D:/Praktikum_Digital_System/Chapter_5_Four_Bit_Multiplier/Chapter_5_Four_Bit_Multiplier.srcs/sources_1/new/Four_bit_Multiplier.vhd:12]
+INFO: [Synth 8-3491] module 'half_adder' declared at 'D:/Praktikum_Digital_System/Chapter_5_Four_Bit_Multiplier/Chapter_5_Four_Bit_Multiplier.srcs/sources_1/new/half_adder.vhd:4' bound to instance 'HA1' of component 'half_adder' [D:/Praktikum_Digital_System/Chapter_5_Four_Bit_Multiplier/Chapter_5_Four_Bit_Multiplier.srcs/sources_1/new/Four_bit_Multiplier.vhd:60]
+INFO: [Synth 8-638] synthesizing module 'half_adder' [D:/Praktikum_Digital_System/Chapter_5_Four_Bit_Multiplier/Chapter_5_Four_Bit_Multiplier.srcs/sources_1/new/half_adder.vhd:11]
+INFO: [Synth 8-256] done synthesizing module 'half_adder' (0#1) [D:/Praktikum_Digital_System/Chapter_5_Four_Bit_Multiplier/Chapter_5_Four_Bit_Multiplier.srcs/sources_1/new/half_adder.vhd:11]
+INFO: [Synth 8-3491] module 'full_adder' declared at 'D:/Praktikum_Digital_System/Chapter_5_Four_Bit_Multiplier/Chapter_5_Four_Bit_Multiplier.srcs/sources_1/new/full_adder.vhd:4' bound to instance 'FA1' of component 'full_adder' [D:/Praktikum_Digital_System/Chapter_5_Four_Bit_Multiplier/Chapter_5_Four_Bit_Multiplier.srcs/sources_1/new/Four_bit_Multiplier.vhd:61]
+INFO: [Synth 8-638] synthesizing module 'full_adder' [D:/Praktikum_Digital_System/Chapter_5_Four_Bit_Multiplier/Chapter_5_Four_Bit_Multiplier.srcs/sources_1/new/full_adder.vhd:11]
+INFO: [Synth 8-3491] module 'half_adder' declared at 'D:/Praktikum_Digital_System/Chapter_5_Four_Bit_Multiplier/Chapter_5_Four_Bit_Multiplier.srcs/sources_1/new/half_adder.vhd:4' bound to instance 'comp1' of component 'half_adder' [D:/Praktikum_Digital_System/Chapter_5_Four_Bit_Multiplier/Chapter_5_Four_Bit_Multiplier.srcs/sources_1/new/full_adder.vhd:33]
+INFO: [Synth 8-3491] module 'half_adder' declared at 'D:/Praktikum_Digital_System/Chapter_5_Four_Bit_Multiplier/Chapter_5_Four_Bit_Multiplier.srcs/sources_1/new/half_adder.vhd:4' bound to instance 'comp2' of component 'half_adder' [D:/Praktikum_Digital_System/Chapter_5_Four_Bit_Multiplier/Chapter_5_Four_Bit_Multiplier.srcs/sources_1/new/full_adder.vhd:34]
+INFO: [Synth 8-3491] module 'or_gate' declared at 'D:/Praktikum_Digital_System/Chapter_5_Four_Bit_Multiplier/Chapter_5_Four_Bit_Multiplier.srcs/sources_1/new/or_gate.vhd:4' bound to instance 'comp3' of component 'or_gate' [D:/Praktikum_Digital_System/Chapter_5_Four_Bit_Multiplier/Chapter_5_Four_Bit_Multiplier.srcs/sources_1/new/full_adder.vhd:35]
+INFO: [Synth 8-638] synthesizing module 'or_gate' [D:/Praktikum_Digital_System/Chapter_5_Four_Bit_Multiplier/Chapter_5_Four_Bit_Multiplier.srcs/sources_1/new/or_gate.vhd:12]
+INFO: [Synth 8-256] done synthesizing module 'or_gate' (0#1) [D:/Praktikum_Digital_System/Chapter_5_Four_Bit_Multiplier/Chapter_5_Four_Bit_Multiplier.srcs/sources_1/new/or_gate.vhd:12]
+INFO: [Synth 8-256] done synthesizing module 'full_adder' (0#1) [D:/Praktikum_Digital_System/Chapter_5_Four_Bit_Multiplier/Chapter_5_Four_Bit_Multiplier.srcs/sources_1/new/full_adder.vhd:11]
+INFO: [Synth 8-3491] module 'full_adder' declared at 'D:/Praktikum_Digital_System/Chapter_5_Four_Bit_Multiplier/Chapter_5_Four_Bit_Multiplier.srcs/sources_1/new/full_adder.vhd:4' bound to instance 'FA2' of component 'full_adder' [D:/Praktikum_Digital_System/Chapter_5_Four_Bit_Multiplier/Chapter_5_Four_Bit_Multiplier.srcs/sources_1/new/Four_bit_Multiplier.vhd:62]
+INFO: [Synth 8-3491] module 'half_adder' declared at 'D:/Praktikum_Digital_System/Chapter_5_Four_Bit_Multiplier/Chapter_5_Four_Bit_Multiplier.srcs/sources_1/new/half_adder.vhd:4' bound to instance 'HA2' of component 'half_adder' [D:/Praktikum_Digital_System/Chapter_5_Four_Bit_Multiplier/Chapter_5_Four_Bit_Multiplier.srcs/sources_1/new/Four_bit_Multiplier.vhd:63]
+INFO: [Synth 8-3491] module 'half_adder' declared at 'D:/Praktikum_Digital_System/Chapter_5_Four_Bit_Multiplier/Chapter_5_Four_Bit_Multiplier.srcs/sources_1/new/half_adder.vhd:4' bound to instance 'HA3' of component 'half_adder' [D:/Praktikum_Digital_System/Chapter_5_Four_Bit_Multiplier/Chapter_5_Four_Bit_Multiplier.srcs/sources_1/new/Four_bit_Multiplier.vhd:64]
+INFO: [Synth 8-3491] module 'full_adder' declared at 'D:/Praktikum_Digital_System/Chapter_5_Four_Bit_Multiplier/Chapter_5_Four_Bit_Multiplier.srcs/sources_1/new/full_adder.vhd:4' bound to instance 'FA3' of component 'full_adder' [D:/Praktikum_Digital_System/Chapter_5_Four_Bit_Multiplier/Chapter_5_Four_Bit_Multiplier.srcs/sources_1/new/Four_bit_Multiplier.vhd:65]
+INFO: [Synth 8-3491] module 'full_adder' declared at 'D:/Praktikum_Digital_System/Chapter_5_Four_Bit_Multiplier/Chapter_5_Four_Bit_Multiplier.srcs/sources_1/new/full_adder.vhd:4' bound to instance 'FA4' of component 'full_adder' [D:/Praktikum_Digital_System/Chapter_5_Four_Bit_Multiplier/Chapter_5_Four_Bit_Multiplier.srcs/sources_1/new/Four_bit_Multiplier.vhd:66]
+INFO: [Synth 8-3491] module 'full_adder' declared at 'D:/Praktikum_Digital_System/Chapter_5_Four_Bit_Multiplier/Chapter_5_Four_Bit_Multiplier.srcs/sources_1/new/full_adder.vhd:4' bound to instance 'FA5' of component 'full_adder' [D:/Praktikum_Digital_System/Chapter_5_Four_Bit_Multiplier/Chapter_5_Four_Bit_Multiplier.srcs/sources_1/new/Four_bit_Multiplier.vhd:67]
+INFO: [Synth 8-3491] module 'half_adder' declared at 'D:/Praktikum_Digital_System/Chapter_5_Four_Bit_Multiplier/Chapter_5_Four_Bit_Multiplier.srcs/sources_1/new/half_adder.vhd:4' bound to instance 'HA4' of component 'half_adder' [D:/Praktikum_Digital_System/Chapter_5_Four_Bit_Multiplier/Chapter_5_Four_Bit_Multiplier.srcs/sources_1/new/Four_bit_Multiplier.vhd:68]
+INFO: [Synth 8-3491] module 'full_adder' declared at 'D:/Praktikum_Digital_System/Chapter_5_Four_Bit_Multiplier/Chapter_5_Four_Bit_Multiplier.srcs/sources_1/new/full_adder.vhd:4' bound to instance 'FA6' of component 'full_adder' [D:/Praktikum_Digital_System/Chapter_5_Four_Bit_Multiplier/Chapter_5_Four_Bit_Multiplier.srcs/sources_1/new/Four_bit_Multiplier.vhd:69]
+INFO: [Synth 8-3491] module 'full_adder' declared at 'D:/Praktikum_Digital_System/Chapter_5_Four_Bit_Multiplier/Chapter_5_Four_Bit_Multiplier.srcs/sources_1/new/full_adder.vhd:4' bound to instance 'FA7' of component 'full_adder' [D:/Praktikum_Digital_System/Chapter_5_Four_Bit_Multiplier/Chapter_5_Four_Bit_Multiplier.srcs/sources_1/new/Four_bit_Multiplier.vhd:70]
+INFO: [Synth 8-3491] module 'full_adder' declared at 'D:/Praktikum_Digital_System/Chapter_5_Four_Bit_Multiplier/Chapter_5_Four_Bit_Multiplier.srcs/sources_1/new/full_adder.vhd:4' bound to instance 'FA8' of component 'full_adder' [D:/Praktikum_Digital_System/Chapter_5_Four_Bit_Multiplier/Chapter_5_Four_Bit_Multiplier.srcs/sources_1/new/Four_bit_Multiplier.vhd:71]
+INFO: [Synth 8-256] done synthesizing module 'Four_bit_Multiplier' (0#1) [D:/Praktikum_Digital_System/Chapter_5_Four_Bit_Multiplier/Chapter_5_Four_Bit_Multiplier.srcs/sources_1/new/Four_bit_Multiplier.vhd:12]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 1394.383 ; gain = 501.922
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 1394.383 ; gain = 501.922
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 1394.383 ; gain = 501.922
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1394.383 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [D:/Praktikum_Digital_System/Chapter_5_Four_Bit_Multiplier/Chapter_5_Four_Bit_Multiplier.srcs/constrs_1/new/pinDefinition.xdc]
+Finished Parsing XDC File [D:/Praktikum_Digital_System/Chapter_5_Four_Bit_Multiplier/Chapter_5_Four_Bit_Multiplier.srcs/constrs_1/new/pinDefinition.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [D:/Praktikum_Digital_System/Chapter_5_Four_Bit_Multiplier/Chapter_5_Four_Bit_Multiplier.srcs/constrs_1/new/pinDefinition.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/Four_bit_Multiplier_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/Four_bit_Multiplier_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1486.305 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1486.305 ; gain = 0.000
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 1486.305 ; gain = 593.844
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a100tcsg324-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 1486.305 ; gain = 593.844
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 1486.305 ; gain = 593.844
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 1486.305 ; gain = 593.844
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---XORs : 
+	   2 Input      1 Bit         XORs := 20    
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 240 (col length:80)
+BRAMs: 270 (col length: RAMB18 80 RAMB36 40)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:11 ; elapsed = 00:00:11 . Memory (MB): peak = 1486.305 ; gain = 593.844
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:14 ; elapsed = 00:00:14 . Memory (MB): peak = 1486.305 ; gain = 593.844
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:14 ; elapsed = 00:00:14 . Memory (MB): peak = 1486.305 ; gain = 593.844
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:14 ; elapsed = 00:00:14 . Memory (MB): peak = 1486.305 ; gain = 593.844
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:17 ; elapsed = 00:00:17 . Memory (MB): peak = 1486.305 ; gain = 593.844
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:17 ; elapsed = 00:00:17 . Memory (MB): peak = 1486.305 ; gain = 593.844
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:17 ; elapsed = 00:00:17 . Memory (MB): peak = 1486.305 ; gain = 593.844
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:17 ; elapsed = 00:00:17 . Memory (MB): peak = 1486.305 ; gain = 593.844
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:17 ; elapsed = 00:00:17 . Memory (MB): peak = 1486.305 ; gain = 593.844
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:17 ; elapsed = 00:00:17 . Memory (MB): peak = 1486.305 ; gain = 593.844
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-----+------+
+|      |Cell |Count |
++------+-----+------+
+|1     |LUT2 |     1|
+|2     |LUT4 |     5|
+|3     |LUT6 |    12|
+|4     |IBUF |     8|
+|5     |OBUF |     8|
++------+-----+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:17 ; elapsed = 00:00:17 . Memory (MB): peak = 1486.305 ; gain = 593.844
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 1 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:11 ; elapsed = 00:00:16 . Memory (MB): peak = 1486.305 ; gain = 501.922
+Synthesis Optimization Complete : Time (s): cpu = 00:00:17 ; elapsed = 00:00:17 . Memory (MB): peak = 1486.305 ; gain = 593.844
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1486.305 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1486.305 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 20e6a9fd
+INFO: [Common 17-83] Releasing license: Synthesis
+42 Infos, 1 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:20 ; elapsed = 00:00:21 . Memory (MB): peak = 1486.305 ; gain = 986.898
+INFO: [Common 17-1381] The checkpoint 'D:/Praktikum_Digital_System/Chapter_5_Four_Bit_Multiplier/Chapter_5_Four_Bit_Multiplier.runs/synth_1/Four_bit_Multiplier.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file Four_bit_Multiplier_utilization_synth.rpt -pb Four_bit_Multiplier_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Thu Sep 11 14:08:30 2025...

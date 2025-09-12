@@ -1,0 +1,5 @@
+set_property SRC_FILE_INFO {cfile:D:/Praktikum_Digital_System/Chapter_7_Clock_and_Timing/Chapter_7_Clock_and_Timing.srcs/constrs_1/new/pinDefinition.xdc rfile:../../../Chapter_7_Clock_and_Timing.srcs/constrs_1/new/pinDefinition.xdc id:1} [current_design]
+set_property src_info {type:XDC file:1 line:3 export:INPUT save:INPUT read:READ} [current_design]
+set_property PACKAGE_PIN H17 [get_ports output]
+set_property src_info {type:XDC file:1 line:4 export:INPUT save:INPUT read:READ} [current_design]
+set_property PACKAGE_PIN E3 [get_ports source_Clk]
